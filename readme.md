@@ -132,8 +132,6 @@ RESUME CHATBOT USING RETRIEVAL-AUGMENTED GENERATION (RAG)
 
 4️⃣ Ask resume-related questions via command line  
 
-❌ To exit the chatbot, type:
-exit
 
 -------------------------------------------------------
 
@@ -166,11 +164,5 @@ exit
 
 -------------------------------------------------------
 
-👤 AUTHOR
----------
-Trinabh Singh Thakur  
-B.Tech CSE (Artificial Intelligence & Machine Learning)
 
--------------------------------------------------------
-END OF FILE
--------------------------------------------------------
+
